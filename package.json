@@ -1,0 +1,35 @@
+{
+  "name": "latent",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/offline.mjs",
+    "preview": "vite preview",
+    "test": "vitest run src",
+    "benchmark": "tsx scripts/benchmark.ts",
+    "e2e": "playwright test",
+    "measure": "tsx scripts/profile.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

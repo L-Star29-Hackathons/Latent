@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+coverage/
+test-results/
+playwright-report/
+.pnpm-store/
+.tmp/
+*.local
+.env*
+*.log
+*.tsbuildinfo
+.DS_Store
