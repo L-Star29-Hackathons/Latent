@@ -1,5 +1,7 @@
 # Latent
 
+[Open the digital logic lab](https://l-star29-hackathons.github.io/Latent/)
+
 A student predicts the output of a one-bit memory circuit. Latent runs competing rules on the same inputs, finds a small experiment that separates them, and lets the student edit and verify a virtual circuit. Everything runs in the browser.
 
 ## Run locally
@@ -45,6 +47,8 @@ Browser tests start a private Vite preview of the latest build and expect instal
 The simulator uses deterministic binary signals. One input changes at a time. A finite proof establishes equality of output behavior under those rules. It says nothing about the physical timing of a chip or lasting student understanding. The error rate and model library are assumptions. A student might use a different rule or change strategies. Generated hypotheses have not been validated as a catalog of human misconceptions.
 
 ## Static build
+
+GitHub Pages serves the root of the `gh-pages` branch at `/Latent/`. The `main` branch contains source and a local Live Server launcher. Pushing source alone does not update the published lab. For a new release, run `pnpm test`, `pnpm build` and `pnpm e2e`, then publish the contents of `dist/` at the root of `gh-pages` with an empty `.nojekyll` file. Keep the branch history intact. Browser tests serve the build under the same project path as Pages.
 
 Run `pnpm build` and `pnpm preview`. Serve the entire dist directory from a single folder using localhost or HTTPS. The Vite base is relative and routes use fragments, so a repository subdirectory works without a rewrite rule. The generated service worker caches the shell, local fonts, notices and benchmark worker after the first online load. Close older tabs before testing a new cached build. Opening index.html directly from disk will not run the app.
 
